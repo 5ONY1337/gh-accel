@@ -1,6 +1,6 @@
 # 仓库元信息（GitHub About / Topics 用）
 
-仓库名建议：`github-accel`
+仓库名：`gh-accel`（`5ONY1337/gh-accel`，复用 2026-12-09 创建的空仓库）
 
 ## Description（英文）
 
